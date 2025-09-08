@@ -1,0 +1,10 @@
+main : viết logic code
+folder java: dùng để định dạng đương dẫn
+foler resource : chưa file html
+folder static: file public  (ai cũng lấy được)
+template: chứa html
+test : viết file test
+
+file application.properties( file cấu hinnh) : chứa thông tin cấu hình liên quan đến thư viện mình sử dụng
+
+file pom.xml:
